@@ -8,6 +8,7 @@ class PaymentServiceApplicationTests {
 
     @Test
     void contextLoads() {
+        int a = 1 / 0; // cố tình gây lỗi
     }
 
 }
